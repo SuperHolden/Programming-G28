@@ -47,4 +47,4 @@ It estimates heart rate in Python from an optical sensor CSV file and a fingerti
 
 ## Documentation
 
-See the report PDF for full methods, discussion, references, and the Category 2 AI declaration.
+Please refer to the report for further details.
